@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env/
+.venv/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+
+# SQLite
+*.sqlite3
+*.db
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+
+# coverage
+.coverage
+htmlcov/
+
+# build
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Uploaded files
+uploads/
+
+# Temporary files
+temp/
+tmp/
+
+# Vector index cache
+*.index
+
+# Runtime cache
+.cache/
+
+# Docker
+docker-compose.override.yml
+
+# Uvicorn
+uvicorn.log
+
+# Local pgAdmin
+.pgadmin/
+
+# Generated embeddings (optional)
+embeddings_cache/
+
+# OS generated files
+Desktop.ini
