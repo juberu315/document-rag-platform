@@ -9,4 +9,4 @@ DATABASE_URL = os.getenv("DATABASE_URL")
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "text-embedding-3-small")
 CHAT_MODEL = os.getenv("CHAT_MODEL", "gpt-5.4-mini")
 
-EMBEDDING_DIMENSION = 1536
+EMBEDDING_DIMENSION = 384

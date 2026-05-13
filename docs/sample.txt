@@ -1,0 +1,36 @@
+Company Knowledge Base
+
+Remote Work Policy
+
+Employees are allowed to work remotely up to three days per week.
+Remote work must be approved by the employee's manager.
+Employees must be available during core business hours from 10 AM to 4 PM.
+
+Vacation Policy
+
+Full-time employees receive 20 paid vacation days per year.
+Unused vacation days can be carried over for up to 5 days into the next year.
+Vacation requests must be submitted at least two weeks in advance.
+
+Sick Leave Policy
+
+Employees receive 10 sick leave days per year.
+A doctor's note is required if sick leave exceeds three consecutive days.
+
+Expense Policy
+
+Employees can claim travel expenses when they provide valid receipts.
+Meal expenses are limited to 30 dollars per day.
+Hotel expenses must be approved before travel.
+
+Laptop Policy
+
+Each full-time employee receives one company laptop.
+Lost or stolen laptops must be reported to the IT department within 24 hours.
+Employees must return laptops when leaving the company.
+
+Security Policy
+
+Passwords must contain at least 12 characters.
+Employees must enable two-factor authentication on company accounts.
+Confidential documents must not be shared outside the company.
